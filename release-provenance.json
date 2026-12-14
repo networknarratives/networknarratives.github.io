@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:57:03.924Z",
+  "generatedAt": "2026-12-14T08:47:26.844Z",
   "description": "Observed local source and distribution identities. This record does not assert upstream equivalence, a complete patch history, or reproducibility from the historical upstream revision. JavaScript output may be transformed by the build.",
   "sourceManifest": {
     "path": "public/vistorian2/source-manifest.json",
@@ -262,7 +262,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "f43a42958918378359e31c705af79bcca0b74decd68c9b7d1a200d9fd3960bfe",
+        "sha256": "203b224ea7bd21718b2c399399d86f4a1c610cf8097a03a23e7852b525dbbb6a",
         "bytes": 676
       },
       {
@@ -361,9 +361,9 @@
         "bytes": 1321
       },
       {
-        "path": "js/index.d33ddc13eff7.js",
-        "sha256": "7484c3caa4de053d8c6e021d8c981b50b1c0bffa825aa74735154ebc38572afa",
-        "bytes": 361579
+        "path": "js/index.2a6c4be4a0a5.js",
+        "sha256": "7d2618c505152e5d7fcd3ec01655b9781129179459810a5e44b619a5d4d56ec9",
+        "bytes": 361361
       },
       {
         "path": "js/runtime.01ff89cac458.js",
@@ -431,8 +431,8 @@
         "bytes": 24762
       }
     ],
-    "bytes": 19782700,
-    "sha256": "395958b2857d888d14edd09e1aae09cc0d8e13890f20603ade39431d4bca5f0e",
+    "bytes": 19782482,
+    "sha256": "95b5a12c4fa53730d638ef93794c6934d93a04a320902a0b50b622b62ef3abfb",
     "hashDefinition": "SHA-256 of JSON.stringify(files), sorted lexically by relative path; release-provenance.json itself is excluded."
   }
 }
