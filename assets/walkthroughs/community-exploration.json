@@ -7,6 +7,9 @@
     "children": [
         {
             "name": "cluster-info-overall",
+            "moreAbout": {
+                "sources": []
+            },
             "title": "Clusters",
             "walkthrough": "section",
             "sectionType": "connectivity",
@@ -18,10 +21,19 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "overview"],
+                    "topic": [
+                        "connectivity",
+                        "overview"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ]
                 },
                 {
                     "name": "largest-cluster",
@@ -30,11 +42,19 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "overview"],
+                    "topic": [
+                        "connectivity",
+                        "overview"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "subgraph"
+                    "return": "subgraph",
+                    "requires": [
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ]
                 },
                 {
                     "name": "smallest-cluster",
@@ -43,16 +63,29 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "overview"],
+                    "topic": [
+                        "connectivity",
+                        "overview"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "subgraph"
+                    "return": "subgraph",
+                    "requires": [
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ]
                 }
             ]
         },
         {
             "name": "node-connectivity-overall",
+            "moreAbout": {
+                "sources": [
+                    "centrality-exploration/degree-centrality"
+                ]
+            },
             "title": "Node Connectivity",
             "walkthrough": "section",
             "sectionType": "connectivity",
@@ -64,16 +97,30 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "nodes"],
+                    "topic": [
+                        "connectivity",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ]
                 }
             ]
         },
         {
             "name": "connection-info-overall",
+            "moreAbout": {
+                "allow": [
+                    "link-number"
+                ]
+            },
             "title": "Connections",
             "walkthrough": "section",
             "sectionType": "connectivity",
@@ -85,10 +132,18 @@
                     "scope": "nodes",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "statistics"],
+                    "topic": [
+                        "connectivity",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ]
                 },
                 {
                     "name": "most-connected-outside-cluster",
@@ -97,11 +152,18 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "subgraph"
+                    "return": "subgraph",
+                    "requires": [
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ]
                 },
                 {
                     "name": "least-connected-outside-cluster",
@@ -110,11 +172,18 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "subgraph"
+                    "return": "subgraph",
+                    "requires": [
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ]
                 }
             ]
         }

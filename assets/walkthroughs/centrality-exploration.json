@@ -7,6 +7,9 @@
     "children": [
         {
             "name": "high-level-quantities",
+            "moreAbout": {
+                "sources": []
+            },
             "title": "High-level Quantities",
             "walkthrough": "section",
             "sectionType": "statistics",
@@ -18,10 +21,15 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["statistics"],
+                    "topic": [
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes"
+                    ]
                 },
                 {
                     "name": "link-number",
@@ -30,10 +38,16 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "network-density",
@@ -42,15 +56,26 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["density"],
+                    "topic": [
+                        "density"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "density"
+                    ]
                 }
             ]
         },
         {
             "name": "degree-centrality",
+            "moreAbout": {
+                "allow": [
+                    "node-degree-outlier-top"
+                ]
+            },
             "title": "Degree Centrality",
             "walkthrough": "section",
             "sectionType": "centrality",
@@ -62,10 +87,16 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "most-connected-node",
@@ -74,11 +105,18 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "least-connected-node",
@@ -87,16 +125,26 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 }
             ]
         },
         {
             "name": "betweenness-centrality",
+            "moreAbout": {
+                "sources": []
+            },
             "title": "Betweenness Centrality",
             "walkthrough": "section",
             "sectionType": "centrality",
@@ -108,16 +156,27 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "nodes"],
+                    "topic": [
+                        "connectivity",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 }
             ]
         },
         {
             "name": "closeness-centrality",
+            "moreAbout": {
+                "sources": []
+            },
             "title": "Closeness Centrality",
             "walkthrough": "section",
             "sectionType": "centrality",
@@ -129,11 +188,19 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "nodes"],
+                    "topic": [
+                        "connectivity",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 }
             ]
         }

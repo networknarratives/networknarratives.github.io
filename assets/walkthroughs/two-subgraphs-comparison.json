@@ -1,7 +1,7 @@
 {
     "name": "two-subgraphs-comparison",
-    "title": "Two Subgraphs Comparison",
-    "abstract": "Compares two specified subsets of nodes and links (e.g., regions, subgraphs).",
+    "title": "Subgraph Comparison",
+    "abstract": "Compare the size and internal structure of two selected subgraphs, then explore the links between them.",
     "walkthrough": "walkthrough",
     "walkthroughType": "two-subgraphs",
     "children": [
@@ -10,46 +10,271 @@
             "title": "General Metrics",
             "walkthrough": "section",
             "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
             "children": [
                 {
-                    "name": "node-number",
-                    "title": "Number of nodes",
+                    "name": "number-of-nodes-a",
+                    "title": "Nodes in A",
                     "walkthrough": "slide",
-                    "scope": "overall",
+                    "scope": "two-subgraphs",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["statistics"],
+                    "topic": [
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes"
+                    ]
                 },
                 {
-                    "name": "link-number",
-                    "title": "Number of links",
+                    "name": "number-of-nodes-b",
+                    "title": "Nodes in B",
                     "walkthrough": "slide",
-                    "scope": "overall",
+                    "scope": "two-subgraphs",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes"
+                    ]
+                },
+                {
+                    "name": "number-of-links-a",
+                    "title": "Internal links in A",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "number-of-links-b",
+                    "title": "Internal links in B",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "average-node-degree-comparison",
+                    "title": "Average internal degree",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "average-link-weight-comparison",
+                    "title": "Average link weight",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "weight"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 }
             ]
         },
         {
-            "name": "important-nodes",
-            "title": "Important Nodes",
+            "name": "key-nodes-links",
+            "title": "Key Nodes and Links",
             "walkthrough": "section",
             "sectionType": "statistics",
-            "children": []
+            "moreAbout": {
+                "sources": []
+            },
+            "children": [
+                {
+                    "name": "most-connected-node-a",
+                    "title": "Most neighbors in A",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "most-connected-node-b",
+                    "title": "Most neighbors in B",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "link-weight-outlier-top-a",
+                    "title": "Strongest link in A",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "weight"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
+                },
+                {
+                    "name": "link-weight-outlier-top-b",
+                    "title": "Strongest link in B",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "weight"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
+                }
+            ]
         },
         {
             "name": "connections-between",
-            "title": "Connections between two subgraphs",
+            "title": "Connections between A and B",
             "walkthrough": "section",
             "sectionType": "statistics",
-            "children": []
+            "moreAbout": {
+                "sources": []
+            },
+            "children": [
+                {
+                    "name": "inter-subgraph-link-number",
+                    "title": "Links between groups",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "degree"
+                    ],
+                    "moreAbout": [
+                        "inter-subgraph-total-link-weight"
+                    ]
+                },
+                {
+                    "name": "inter-subgraph-involved-nodes",
+                    "title": "Participating nodes",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "inter-subgraph-strongest-link",
+                    "title": "Strongest link between groups",
+                    "walkthrough": "slide",
+                    "scope": "two-subgraphs",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "weight"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
+                }
+            ]
         }
     ]
 }

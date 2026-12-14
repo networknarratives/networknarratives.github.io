@@ -18,10 +18,15 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["statistics"],
+                    "topic": [
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes"
+                    ]
                 },
                 {
                     "name": "node-geography",
@@ -30,10 +35,16 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["geography"],
+                    "topic": [
+                        "geography"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "node-geography"
+                    ]
                 },
                 {
                     "name": "link-weight-sum-node",
@@ -42,10 +53,17 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["weight"],
+                    "topic": [
+                        "weight"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 },
                 {
                     "name": "connectivity-ranking-node",
@@ -54,10 +72,17 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 }
             ]
         },
@@ -74,11 +99,17 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["node-neighbors"],
+                    "topic": [
+                        "node-neighbors"
+                    ],
                     "text": "",
                     "extensible": false,
                     "extension": null,
-                    "return": "subgraph"
+                    "return": "subgraph",
+                    "requires": [
+                        "nodes",
+                        "links"
+                    ]
                 },
                 {
                     "name": "neighboring-node-proportion",
@@ -87,10 +118,16 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["node-neighbors"],
+                    "topic": [
+                        "node-neighbors"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links"
+                    ]
                 },
                 {
                     "name": "largest-link-neighbor",
@@ -99,10 +136,16 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["weight"],
+                    "topic": [
+                        "weight"
+                    ],
                     "text": "",
                     "extensible": true,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 },
                 {
                     "name": "smallest-link-neighbor",
@@ -111,10 +154,16 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["weight"],
+                    "topic": [
+                        "weight"
+                    ],
                     "text": "",
                     "extensible": true,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 },
                 {
                     "name": "farthest-node-neighbor",
@@ -123,11 +172,20 @@
                     "scope": "nodes",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["geography", "connectivity"],
+                    "topic": [
+                        "geography",
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "node-geography"
+                    ]
                 },
                 {
                     "name": "neighboring-link-number",
@@ -136,10 +194,16 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "neighboring-link-weight-proportion",
@@ -148,10 +212,16 @@
                     "scope": "node",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["weight"],
+                    "topic": [
+                        "weight"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 },
                 {
                     "name": "most-connected-node-neighbor",
@@ -160,11 +230,18 @@
                     "scope": "nodes",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 }
             ]
         },
@@ -181,11 +258,17 @@
                     "scope": "nodes",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["node-neighbors"],
+                    "topic": [
+                        "node-neighbors"
+                    ],
                     "text": "",
                     "extensible": false,
                     "extension": null,
-                    "return": "subgraph"
+                    "return": "subgraph",
+                    "requires": [
+                        "nodes",
+                        "links"
+                    ]
                 },
                 {
                     "name": "neighboring-node-proportion-neighbor",
@@ -194,10 +277,16 @@
                     "scope": "nodes",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["node-neighbors"],
+                    "topic": [
+                        "node-neighbors"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links"
+                    ]
                 }
             ]
         }

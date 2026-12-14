@@ -18,10 +18,15 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["statistics"],
+                    "topic": [
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes"
+                    ]
                 },
                 {
                     "name": "link-number-regional",
@@ -30,10 +35,16 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "subgraph-density",
@@ -42,10 +53,16 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["density"],
+                    "topic": [
+                        "density"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "density"
+                    ]
                 },
                 {
                     "name": "subgraph-density-comparison",
@@ -54,10 +71,16 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["density"],
+                    "topic": [
+                        "density"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "density"
+                    ]
                 }
             ]
         },
@@ -74,11 +97,19 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "nodes"],
+                    "topic": [
+                        "connectivity",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "most-connected-node-regional-ranking",
@@ -87,10 +118,18 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "statistics"],
+                    "topic": [
+                        "connectivity",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "most-connected-node-regional-link-weight-ranking",
@@ -99,10 +138,18 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["weight", "statistics"],
+                    "topic": [
+                        "weight",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 },
                 {
                     "name": "least-connected-node-regional",
@@ -111,11 +158,19 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "nodes"],
+                    "topic": [
+                        "connectivity",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": true,
                     "extension": null,
-                    "return": "one-node"
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "least-connected-node-regional-ranking",
@@ -124,10 +179,18 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity", "statistics"],
+                    "topic": [
+                        "connectivity",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
                 }
             ]
         },
@@ -144,10 +207,17 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["weight", "statistics"],
+                    "topic": [
+                        "weight",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 },
                 {
                     "name": "strongest-link-regional",
@@ -156,10 +226,16 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["weight"],
+                    "topic": [
+                        "weight"
+                    ],
                     "text": "",
                     "extensible": true,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 },
                 {
                     "name": "weakest-link-regional",
@@ -168,10 +244,16 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["weight"],
+                    "topic": [
+                        "weight"
+                    ],
                     "text": "",
                     "extensible": true,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 }
             ]
         },
@@ -188,10 +270,16 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["connectivity"],
+                    "topic": [
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
                 },
                 {
                     "name": "strongest-link-outside",
@@ -200,10 +288,16 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["weight"],
+                    "topic": [
+                        "weight"
+                    ],
                     "text": "",
                     "extensible": true,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 },
                 {
                     "name": "weakest-link-outside",
@@ -212,10 +306,16 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["weight"],
+                    "topic": [
+                        "weight"
+                    ],
                     "text": "",
                     "extensible": true,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ]
                 }
             ]
         },
@@ -232,10 +332,19 @@
                     "scope": "region",
                     "linkType": "both",
                     "weightType": "weighted",
-                    "topic": ["connectivity", "nodes"],
+                    "topic": [
+                        "connectivity",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ]
                 }
             ]
         }

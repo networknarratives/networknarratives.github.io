@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunknetwork_narratives=self.webpackChunknetwork_narratives||[]).push([[830],{84336:function(n,e,a){a.d(e,{createVistorianGraph:function(){return i}});var r=a(57039),t=a(28218);function i(n){const e=new r.dynamicgraph.DynamicGraph;return e.initDynamicGraph(n),n.linkSchema.time>=0&&n.linkTable.length&&(0,t.ee)(e),e}}}]);

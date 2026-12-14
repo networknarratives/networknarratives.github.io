@@ -1,7 +1,7 @@
 {
     "name": "temporal-network-exploration",
-    "title": "Temporal Network Exploration",
-    "abstract": "Explores a temporal network with overview, evolution and trends.",
+    "title": "Temporal Exploration",
+    "abstract": "Explore the full history, compare consecutive periods and trace how participation and connectivity change.",
     "walkthrough": "walkthrough",
     "walkthroughType": "temporal",
     "children": [
@@ -9,7 +9,15 @@
             "name": "temporal-network-overview",
             "title": "Overview",
             "walkthrough": "section",
-            "sectionType": "overview",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": [
+                    "centrality-exploration/degree-centrality"
+                ],
+                "allow": [
+                    "average-degree-centrality"
+                ]
+            },
             "children": [
                 {
                     "name": "temporal-time-span",
@@ -18,34 +26,60 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal"],
+                    "topic": [
+                        "temporal"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "time"
+                    ]
                 },
                 {
                     "name": "temporal-node-link-number",
-                    "title": "Node and link number",
+                    "title": "Nodes and links",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "node", "link", "statistic"],
+                    "topic": [
+                        "temporal",
+                        "nodes",
+                        "links",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "time"
+                    ]
                 },
                 {
                     "name": "temporal-most-connected-node-top-three",
-                    "title": "Top (three) most connected nodes",
+                    "title": "Top three by total degree",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "node", "connectivity"],
+                    "topic": [
+                        "temporal",
+                        "nodes",
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "time"
+                    ]
                 }
             ]
         },
@@ -53,91 +87,136 @@
             "name": "temporal-network-evolution",
             "title": "Evolution",
             "walkthrough": "section",
-            "sectionType": "temporal",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
             "children": [
                 {
-                    "name": "temporal-initial-link-number",
-                    "title": "Initial link number",
-                    "walkthrough": "slide",
-                    "scope": "overall",
-                    "linkType": "both",
-                    "weightType": "both",
-                    "topic": ["temporal", "link", "statistic"],
-                    "text": "",
-                    "extensible": false,
-                    "extension": null
-                },
-                {
                     "name": "temporal-node-link-first",
-                    "title": "Link number (first period)",
+                    "title": "Period 1 · Activity",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "link", "statistic"],
+                    "topic": [
+                        "temporal",
+                        "links",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "time"
+                    ],
+                    "moreAbout": [
+                        "temporal-initial-link-number"
+                    ]
                 },
                 {
                     "name": "temporal-most-connected-node-first",
-                    "title": "Most central node (first period)",
+                    "title": "Period 1 · Highest degree",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "node"],
+                    "topic": [
+                        "temporal",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "time"
+                    ]
                 },
                 {
                     "name": "temporal-node-link-second",
-                    "title": "Link number (second period)",
+                    "title": "Period 2 · Activity",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "link", "statistic"],
+                    "topic": [
+                        "temporal",
+                        "links",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "time"
+                    ]
                 },
                 {
                     "name": "temporal-most-connected-node-second",
-                    "title": "Most central node (second period)",
+                    "title": "Period 2 · Highest degree",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "node"],
+                    "topic": [
+                        "temporal",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "time"
+                    ]
                 },
                 {
                     "name": "temporal-node-link-third",
-                    "title": "Link number (third period)",
+                    "title": "Period 3 · Activity",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "link", "statistic"],
+                    "topic": [
+                        "temporal",
+                        "links",
+                        "statistics"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "time"
+                    ]
                 },
                 {
                     "name": "temporal-most-connected-node-third",
-                    "title": "Most central node (third period)",
+                    "title": "Period 3 · Highest degree",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "node"],
+                    "topic": [
+                        "temporal",
+                        "nodes"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "time"
+                    ]
                 }
             ]
         },
@@ -145,43 +224,71 @@
             "name": "temporal-network-trend",
             "title": "Trends",
             "walkthrough": "section",
-            "sectionType": "temporal",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
             "children": [
                 {
-                    "name": "temporal-network-density-trend",
-                    "title": "Network density trend",
+                    "name": "temporal-connected-node-trend",
+                    "title": "Active nodes over time",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "density"],
+                    "topic": [
+                        "temporal",
+                        "connectivity"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "time"
+                    ]
                 },
                 {
-                    "name": "temporal-connected-node-trend",
-                    "title": "Connected node number trend",
+                    "name": "temporal-network-density-trend",
+                    "title": "Density over time",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "connectivity"],
+                    "topic": [
+                        "temporal",
+                        "density"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "time",
+                        "density"
+                    ]
                 },
                 {
                     "name": "temporal-most-dense-period",
-                    "title": "Most dense period",
+                    "title": "Densest period",
                     "walkthrough": "slide",
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "connectivity"],
+                    "topic": [
+                        "temporal",
+                        "density"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "time",
+                        "density"
+                    ]
                 },
                 {
                     "name": "temporal-least-dense-period",
@@ -190,10 +297,18 @@
                     "scope": "overall",
                     "linkType": "both",
                     "weightType": "both",
-                    "topic": ["temporal", "connectivity"],
+                    "topic": [
+                        "temporal",
+                        "density"
+                    ],
                     "text": "",
                     "extensible": false,
-                    "extension": null
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "time",
+                        "density"
+                    ]
                 }
             ]
         }

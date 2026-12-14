@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T07:57:03.924Z",
+  "description": "Observed local source and distribution identities. This record does not assert upstream equivalence, a complete patch history, or reproducibility from the historical upstream revision. JavaScript output may be transformed by the build.",
+  "sourceManifest": {
+    "path": "public/vistorian2/source-manifest.json",
+    "sha256": "f4153d614f94da6f463165475b5015b5f9a40eb3b6aab04ac12dee7611e55c29",
+    "bytes": 1805,
+    "upstreamBaseline": {
+      "repository": "https://github.com/vistorian/vistorian",
+      "commit": "e1ca46d7ab90144c7f9fe3b7b96ed929c22bc124",
+      "recordedCommitDate": "2025-08-01",
+      "recordedCommitSubject": "wafflenode update",
+      "recordedRuntimeSha256": "c4aa6b5bf29b4eefd99610dd66d8208387c95c2478f98280a65715a4cc57f91c",
+      "recordedTemplateSha256": null,
+      "evidence": "Previously recorded public/vistorian2/PROVENANCE.md; not independently reverified against upstream during this remediation. No upstream template checksum was recorded."
+    },
+    "localSnapshot": {
+      "recordedOn": "2026-12-13",
+      "relationshipToUpstream": "The current viewer and node-link template are repository-local files with project-specific modifications. This manifest records the observed local snapshot; it does not assert upstream byte equivalence or enumerate the complete modification history.",
+      "generationClaim": "These existing source artifacts were inspected and checksummed; this provenance work did not generate them from the historical upstream revision."
+    }
+  },
+  "resources": [
+    {
+      "id": "viewer",
+      "source": {
+        "path": "public/vistorian2/lib/netpanorama-template-viewer/index.js",
+        "sha256": "255653398719e8e2b45f13f163c59c3747d2ef92b2620dee44bb9156c991340f",
+        "bytes": 5164523
+      },
+      "output": {
+        "path": "vistorian2/lib/netpanorama-template-viewer/index.js",
+        "sha256": "7dbf5ff82c9a122591e6e1bd0a3e89bc9028208fbe66db81a9f93dfb705ea9d4",
+        "bytes": 3845152
+      }
+    },
+    {
+      "id": "template",
+      "source": {
+        "path": "public/vistorian2/templates/nodelink.json",
+        "sha256": "4798346f7329e3b9d1137be1f629615d06568e380b2e0dcb481bc0fc1c7a254f",
+        "bytes": 24762
+      },
+      "output": {
+        "path": "vistorian2/templates/nodelink.json",
+        "sha256": "4798346f7329e3b9d1137be1f629615d06568e380b2e0dcb481bc0fc1c7a254f",
+        "bytes": 24762
+      }
+    }
+  ],
+  "lockfile": {
+    "path": "package-lock.json",
+    "sha256": "b49fd0c69e3dc214f190b269dc8090f8b6916cb895394b0b3f7d78a2d1e2430e",
+    "bytes": 1312396
+  },
+  "package": {
+    "name": "network-narratives",
+    "version": "1.1.0",
+    "declaredPackageManager": "npm@11.21.1",
+    "declaredEngines": {
+      "node": ">=24.18.0 <25",
+      "npm": ">=11.16.0 <12"
+    }
+  },
+  "tools": {
+    "versions": {
+      "node": "24.18.0",
+      "npm": "11.16.0",
+      "typescript": "6.0.3",
+      "webpack": "5.112.0"
+    },
+    "versionRecordSha256": "5e72ff2878d02680ed190b9e464fdeaa46b198008fe055b895e41197ae39953d",
+    "hashDefinition": "SHA-256 of JSON.stringify(versions) with version keys sorted lexically; identifies this version record, not executable binaries."
+  },
+  "distribution": {
+    "files": [
+      {
+        "path": "assets/data/README.md",
+        "sha256": "86053394ad1be9861291c36e753335344bf33578cb7b842e8b171951ac23e85a",
+        "bytes": 7067
+      },
+      {
+        "path": "assets/data/bike/flows-bike.csv",
+        "sha256": "85bd124c1628adf9eac2421844da78105a01e96bc9cf92542bb13f83a989b7e1",
+        "bytes": 111980
+      },
+      {
+        "path": "assets/data/bike/locations-bike.csv",
+        "sha256": "513f04f3f5b2ad4a97ef76ddd98364b92945e4e0eb97aa2c44a932ca8dfc87f5",
+        "bytes": 44851
+      },
+      {
+        "path": "assets/data/commuters/flows-commuters.csv",
+        "sha256": "2f4f48ed1f36d3688c42bf9c009a68cd3a4910a989efe95c9b507955517d4779",
+        "bytes": 158013
+      },
+      {
+        "path": "assets/data/commuters/locations-commuters.csv",
+        "sha256": "524f717bbb3c07f8278f41f9ee537acf728bcdfbcb24b0808567bac713d3804a",
+        "bytes": 20135
+      },
+      {
+        "path": "assets/data/marie-boucher/README.md",
+        "sha256": "7e5a039324fd7876698b05c9264348c0f1d4eab7e5c8f0ba99634ddf4c77a168",
+        "bytes": 1095
+      },
+      {
+        "path": "assets/data/marie-boucher/marieboucher.csv",
+        "sha256": "7f24404801f48c3da5e39d8c5033344f54a93cb9da3642953a45cd6d50a2b606",
+        "bytes": 42330
+      },
+      {
+        "path": "assets/data/migration/flows-migration.csv",
+        "sha256": "9223d81d227bdb65bd0675d5b37b3cad43b171655fbc1d776ce57d051bf69efa",
+        "bytes": 14612
+      },
+      {
+        "path": "assets/data/migration/locations-migration.csv",
+        "sha256": "291aa8126fa6d4ef505e70b43cc20a36e8cf94f1d5b5514592a52ee26849c8b7",
+        "bytes": 1175
+      },
+      {
+        "path": "assets/data/relocation/flows-relocation.csv",
+        "sha256": "0ada7e7508be5098b33d57b2f7dc61bca9ccf0010f5889bcaad669da8e716ffd",
+        "bytes": 6900
+      },
+      {
+        "path": "assets/data/relocation/locations-relocation.csv",
+        "sha256": "1d01c28bc24653c4b327d7f1d1e36430c42118b6f535be84787f494768da3e44",
+        "bytes": 1003
+      },
+      {
+        "path": "assets/images/tour-centrality-exploration.png",
+        "sha256": "ab18f98a2ff4c6bbfb13c1ce521af495962b40c9ffae7387e27a3426b70b2662",
+        "bytes": 978593
+      },
+      {
+        "path": "assets/images/tour-community-exploration.png",
+        "sha256": "acce51957e895393aa245bace121989fa8e85e6346de8046d73a37d66ec2e866",
+        "bytes": 1123856
+      },
+      {
+        "path": "assets/images/tour-ego-network-exploration.png",
+        "sha256": "6e6c6138d2a1f550bde77ca0a6abd24cc4dbc19f11646ba1a75608567757ca70",
+        "bytes": 1465970
+      },
+      {
+        "path": "assets/images/tour-network-overview.png",
+        "sha256": "d0d1129adaf042ca062331f75e2d64495141568766730836034c7a595ba62cca",
+        "bytes": 998513
+      },
+      {
+        "path": "assets/images/tour-subgraph-overview.png",
+        "sha256": "f19e9b1c82e82880ee68b9305486068568259607e350c209cd4264989ad9e4b1",
+        "bytes": 1492458
+      },
+      {
+        "path": "assets/walkthroughs/bookmarked.json",
+        "sha256": "e099f86469c40a9f9447abefb561fc29397838f522c6337b4317dae5a19b4683",
+        "bytes": 391
+      },
+      {
+        "path": "assets/walkthroughs/centrality-exploration.json",
+        "sha256": "44eb3820c4b92a7bad97d22352fb51dddaf9cb4477881d671d166dc4c878d79e",
+        "bytes": 6945
+      },
+      {
+        "path": "assets/walkthroughs/community-exploration.json",
+        "sha256": "d3c8d840ba02dbe8ec6a07c0f84dadcc038e5d722a4a169c33076cc132238b7f",
+        "bytes": 6513
+      },
+      {
+        "path": "assets/walkthroughs/ego-network-analysis.json",
+        "sha256": "098aaeb1233fbc17767525b15e454dbee8e1f84b58de17f7bd6d8cfbf8472ce5",
+        "bytes": 10380
+      },
+      {
+        "path": "assets/walkthroughs/follow-a-path.json",
+        "sha256": "8f53572f9379b02f46e4f7edc500e4bdb5a09c0ede60565f6349a2a2da72735f",
+        "bytes": 5550
+      },
+      {
+        "path": "assets/walkthroughs/library.json",
+        "sha256": "8fcdf8daaf553ae29274047f47e1e7ab4d56c862f85f2d4b272377b867fe674a",
+        "bytes": 120424
+      },
+      {
+        "path": "assets/walkthroughs/network-overview.json",
+        "sha256": "302190eca401bc3682143bd47f8b34a967ada26382d5f6472be298e3357d09ab",
+        "bytes": 11365
+      },
+      {
+        "path": "assets/walkthroughs/possible-paths-between-two-nodes.json",
+        "sha256": "6f54b095a9c3f88ab2fdbdd52c14e277366117edb43536d7bed0ceb6fc83d539",
+        "bytes": 6120
+      },
+      {
+        "path": "assets/walkthroughs/subgraph-overview.json",
+        "sha256": "2a341851b43fe9003ecb89b907379dd07b4ccfce51b4415eee97a03cbb95fc25",
+        "bytes": 12319
+      },
+      {
+        "path": "assets/walkthroughs/temporal-network-exploration.json",
+        "sha256": "4ff4bb3c8e291bfd034951289c2d4f516050765ee8988f6486dcd2baeb8d9432",
+        "bytes": 10854
+      },
+      {
+        "path": "assets/walkthroughs/two-nodes-comparison.json",
+        "sha256": "5724b06a510b25fa4d51ac142be572757c7aa52b17b94fd7ba46a86fd22338a1",
+        "bytes": 6579
+      },
+      {
+        "path": "assets/walkthroughs/two-subgraphs-comparison.json",
+        "sha256": "73f896f0a1a6deb8d70a2f76bf0d53c5f2ce85db4dee039cd796d593749d5b70",
+        "bytes": 9739
+      },
+      {
+        "path": "assets/walkthroughs/walkthrough-list.json",
+        "sha256": "bd1f572179e973b8bc657b9ceb65800480a7a758fd2d0b73e9b342d5b96eac1a",
+        "bytes": 2886
+      },
+      {
+        "path": "b797181c93b3755f4fa1.ttf",
+        "sha256": "71cccbf15f547a7392f5f2e0ae0c42d5b64cb29ba690eb346b3cb2aa5e4a19e7",
+        "bytes": 72504
+      },
+      {
+        "path": "css/259.ab83351c69a4.css",
+        "sha256": "1aaa1314fe59fc880d6eb209e1f9d32d2ac40614ff6a51ec67412e18f2ab380c",
+        "bytes": 81529
+      },
+      {
+        "path": "css/940.5f2a668ee4d6.css",
+        "sha256": "751aed79d8adce1d549ac285fd546c305559603280bbe9dcca168f7c9e05a8d7",
+        "bytes": 33793
+      },
+      {
+        "path": "css/961.bf85223e704b.css",
+        "sha256": "9d72c478552ae63d659db66fb745f2fadb2e10eb2e0d014e53df3aa4ec4c0745",
+        "bytes": 123754
+      },
+      {
+        "path": "css/981.5fa18ee5f809.css",
+        "sha256": "5dcacc36439dc775011a6ebbe4d94f42050169af41eb89fd2d972ba92bf67c91",
+        "bytes": 173009
+      },
+      {
+        "path": "css/index.f18153aa9029.css",
+        "sha256": "cd9eea3c5586f2caa733ebaef7a73fe6484c20f08b3f870caa63626bc0e9f0fe",
+        "bytes": 24327
+      },
+      {
+        "path": "css/tours.9c55cd64beec.css",
+        "sha256": "744002c36ba21efd1295e23f8a273db421db5897bdcfe01ae3516ec2dcb09cdb",
+        "bytes": 15652
+      },
+      {
+        "path": "editor.worker.js",
+        "sha256": "5685d2f36d879976ad2e43e442f49d8c14a165ee90f6ecd97fbe7e0d0d4e5db8",
+        "bytes": 207663
+      },
+      {
+        "path": "index.html",
+        "sha256": "f43a42958918378359e31c705af79bcca0b74decd68c9b7d1a200d9fd3960bfe",
+        "bytes": 676
+      },
+      {
+        "path": "js/259.d11da164ccc2.js",
+        "sha256": "805af0073f77e8928c3d2a1e4fce576b19c23562bd355720deebfea39f51525b",
+        "bytes": 2826523
+      },
+      {
+        "path": "js/259.d11da164ccc2.js.LICENSE.txt",
+        "sha256": "e76fe40f6c2cb54e0ac7b59ea6dbb1d431ed40458fee1538ab13e1a874f42513",
+        "bytes": 576
+      },
+      {
+        "path": "js/39.d55d8adc0250.js",
+        "sha256": "0de027d7a19b2b53c39104ed64fcb4c7869db4f1f552c3be94adb3123d384a83",
+        "bytes": 820455
+      },
+      {
+        "path": "js/39.d55d8adc0250.js.LICENSE.txt",
+        "sha256": "2355fa961337587bcf330cdd5fffa4bc73fb8758b9a62b43cfb618aea465f125",
+        "bytes": 44
+      },
+      {
+        "path": "js/674.42072678b8b0.js",
+        "sha256": "6ade56abbba72bb6e84944d8f4b8619e230e2d0ef05dd394f00b5e64ce69c56f",
+        "bytes": 818468
+      },
+      {
+        "path": "js/674.42072678b8b0.js.LICENSE.txt",
+        "sha256": "0d8f66cd4afb566cb5b7e1540c68f43b939d3eba12ace290f18abc4f4cb53ed0",
+        "bytes": 808
+      },
+      {
+        "path": "js/73.d3cd31162982.js",
+        "sha256": "bddf05f376f83474d705a9bf6f8249e565e15a987f0436187a5f94ba4e2bcf64",
+        "bytes": 30936
+      },
+      {
+        "path": "js/76.deac8796c2ad.js",
+        "sha256": "daff4792cc43a1b1dc1b8337c8490ba60a3f0eb07249503653a91c5caf7b3eb4",
+        "bytes": 3872
+      },
+      {
+        "path": "js/839.7042b4d4f7fc.js",
+        "sha256": "3d2247a3704cb73c65f14cd75b8808a1e2bc385835d9e3ce9f17d6ab47ce2274",
+        "bytes": 38319
+      },
+      {
+        "path": "js/839.7042b4d4f7fc.js.LICENSE.txt",
+        "sha256": "ce3489335ed872bc237885f09daa93256c6862151dcb9960ffabd61507623e32",
+        "bytes": 387
+      },
+      {
+        "path": "js/874.46b157f0963c.js",
+        "sha256": "517343c4f5f335a99fcc049479ea365c6db253f6a1292061936924a5e0e1832c",
+        "bytes": 1105585
+      },
+      {
+        "path": "js/874.46b157f0963c.js.LICENSE.txt",
+        "sha256": "aa841b230bc858eae81192776340d0081e9806b8f90cf8f0a817a7456a744cf5",
+        "bytes": 236
+      },
+      {
+        "path": "js/940.6831c130107c.js",
+        "sha256": "d700f74ee97eb5d34f97f6050270fa334c4712d2c2269361984747617e3b675b",
+        "bytes": 1102
+      },
+      {
+        "path": "js/95.858f212604da.js",
+        "sha256": "f5d6ecb9e8cc0bac9a0c5481d7124891f9d4d9dcee5c0bbf86fea2493f8fec9f",
+        "bytes": 1121999
+      },
+      {
+        "path": "js/95.858f212604da.js.LICENSE.txt",
+        "sha256": "23412ec38743557147e61d4b03fe895f67e84390e05e77a32dbe9e42fdae00b1",
+        "bytes": 160
+      },
+      {
+        "path": "js/961.bf4fc911a330.js",
+        "sha256": "6acbc8382493b554fe0e16ed469fa777cc95f995e130baea244a7773e9964894",
+        "bytes": 623857
+      },
+      {
+        "path": "js/961.bf4fc911a330.js.LICENSE.txt",
+        "sha256": "698c3c2435c626ca90e6174aa48f0d71ac4a927f1612468bfa010e08090b4c9e",
+        "bytes": 441
+      },
+      {
+        "path": "js/981.f7024890bcca.js",
+        "sha256": "8ff7267ee056717ba7f148314d04bd00cdde1a2ddb2b45c72f71494efdced176",
+        "bytes": 368899
+      },
+      {
+        "path": "js/981.f7024890bcca.js.LICENSE.txt",
+        "sha256": "b622530716beced784b1e04d54dcb6a8d940ee9930603ca07f3edcfc91f412c1",
+        "bytes": 1321
+      },
+      {
+        "path": "js/index.d33ddc13eff7.js",
+        "sha256": "7484c3caa4de053d8c6e021d8c981b50b1c0bffa825aa74735154ebc38572afa",
+        "bytes": 361579
+      },
+      {
+        "path": "js/runtime.01ff89cac458.js",
+        "sha256": "c62d2c550d2bf3df4df22d02bcc09cdf2e81e52bfef5c4309782faa8e9d13039",
+        "bytes": 5339
+      },
+      {
+        "path": "js/tours.7b7f65c1b623.js",
+        "sha256": "305c8af535de42e7eb7bc9fddd7b1394109bd58749b11b0d1977b32209a4c523",
+        "bytes": 27276
+      },
+      {
+        "path": "js/vistorian-core.3a85b658afee.js",
+        "sha256": "bcf7018e844183d7aa2280ee87894135dad89d80b29dbefd725ca8bfa4f530da",
+        "bytes": 347
+      },
+      {
+        "path": "json.worker.js",
+        "sha256": "f8cf165df96ad6577a4f568801c0aa73e45cf8774886cd2c88e9ea20f8060f78",
+        "bytes": 333843
+      },
+      {
+        "path": "json.worker.js.LICENSE.txt",
+        "sha256": "ce3489335ed872bc237885f09daa93256c6862151dcb9960ffabd61507623e32",
+        "bytes": 387
+      },
+      {
+        "path": "tours/index.html",
+        "sha256": "7b58d1baed414702bf34d62ee0da102df00296a96e22ce63c1e55f2acf0a871e",
+        "bytes": 579
+      },
+      {
+        "path": "vistorian2/PROVENANCE.md",
+        "sha256": "06e44b45076366e959bce8794711cc75477cf8bd697a796dd9e73d89b94da2a9",
+        "bytes": 2867
+      },
+      {
+        "path": "vistorian2/README.md",
+        "sha256": "eb9920c13e11623d4c5b9d07a398d7c3d4630a3cc4d34d8ed7c5871d2eaac9d1",
+        "bytes": 428
+      },
+      {
+        "path": "vistorian2/lib/netpanorama-template-viewer/index.d.ts",
+        "sha256": "b7024be171c7747dbbfa0de1fd80f60bfa32358bbf73bcdbcdab8623d3091831",
+        "bytes": 337
+      },
+      {
+        "path": "vistorian2/lib/netpanorama-template-viewer/index.js",
+        "sha256": "7dbf5ff82c9a122591e6e1bd0a3e89bc9028208fbe66db81a9f93dfb705ea9d4",
+        "bytes": 3845152
+      },
+      {
+        "path": "vistorian2/lib/netpanorama-template-viewer/index.js.LICENSE.txt",
+        "sha256": "909a080e3ff04ee95b97d0fe7e892c0e16765fbca7abff8a6cd04e98c518c7a7",
+        "bytes": 2488
+      },
+      {
+        "path": "vistorian2/source-manifest.json",
+        "sha256": "f4153d614f94da6f463165475b5015b5f9a40eb3b6aab04ac12dee7611e55c29",
+        "bytes": 1805
+      },
+      {
+        "path": "vistorian2/templates/nodelink.json",
+        "sha256": "4798346f7329e3b9d1137be1f629615d06568e380b2e0dcb481bc0fc1c7a254f",
+        "bytes": 24762
+      }
+    ],
+    "bytes": 19782700,
+    "sha256": "395958b2857d888d14edd09e1aae09cc0d8e13890f20603ade39431d4bca5f0e",
+    "hashDefinition": "SHA-256 of JSON.stringify(files), sorted lexically by relative path; release-provenance.json itself is excluded."
+  }
+}
